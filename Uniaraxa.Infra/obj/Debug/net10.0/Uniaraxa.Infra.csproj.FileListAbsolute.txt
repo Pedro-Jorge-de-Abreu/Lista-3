@@ -1,0 +1,15 @@
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.csproj.AssemblyReference.cache
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.AssemblyInfoInputs.cache
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.AssemblyInfo.cs
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.csproj.CoreCompileInputs.cache
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\bin\Debug\net10.0\Uniaraxa.Infra.deps.json
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\bin\Debug\net10.0\Uniaraxa.Infra.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\bin\Debug\net10.0\Uniaraxa.Infra.pdb
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\bin\Debug\net10.0\Uniaraxa.Domain.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\bin\Debug\net10.0\Uniaraxa.Domain.pdb
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.A80064DF.Up2Date
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\refint\Uniaraxa.Infra.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\Uniaraxa.Infra.pdb
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Infra\obj\Debug\net10.0\ref\Uniaraxa.Infra.dll
