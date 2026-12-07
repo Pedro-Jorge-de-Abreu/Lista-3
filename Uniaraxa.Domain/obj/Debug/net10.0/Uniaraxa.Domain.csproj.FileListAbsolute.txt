@@ -1,0 +1,12 @@
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\bin\Debug\net10.0\Uniaraxa.Domain.deps.json
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\bin\Debug\net10.0\Uniaraxa.Domain.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\bin\Debug\net10.0\Uniaraxa.Domain.pdb
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.Domain.AssemblyInfoInputs.cache
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.Domain.AssemblyInfo.cs
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.Domain.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\refint\Uniaraxa.Domain.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.Domain.pdb
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\ref\Uniaraxa.Domain.dll
+C:\Users\Pedro\OneDrive\Documentos\Uniaraxa\Uniaraxa.Domain\obj\Debug\net10.0\Uniaraxa.F70FAE22.Up2Date
